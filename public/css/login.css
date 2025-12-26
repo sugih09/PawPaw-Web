@@ -1,0 +1,413 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quicksand:wght@300..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Rubik", sans-serif;
+ 
+}
+
+
+
+
+body {
+min-height: 100vh;
+background: linear-gradient(to bottom, #5da9e9, #7bb7f0);
+display: flex;
+justify-content: center;
+align-items: center;
+color: #fff;
+}
+
+.container {
+width: 100%;
+max-width: 420px;
+text-align: center;
+}
+
+
+.logo img {
+width: 50px;
+}
+
+
+.cat-box img {
+width: 220px;
+margin: 25px 0;
+}
+
+.form h2 {
+text-align: left;
+margin-bottom: 15px;
+}
+
+
+.form label {
+display: block;
+text-align: left;
+margin-bottom: 6px;
+}
+
+.input-box {
+display: flex;
+align-items: center;
+background: rgba(255,255,255,0.35);
+border-radius: 14px;
+padding: 14px;
+margin-bottom: 18px;
+}
+
+
+.input-box i {
+margin-right: 10px;
+}
+
+.input-box input {
+border: none;
+background: transparent;
+outline: none;
+color: #fff;
+width: 100%;
+}
+
+
+.toggle {
+margin-left: auto;
+cursor: pointer;
+}
+
+.forgot {
+display: block;
+text-align: center;
+margin-bottom: 20px;
+color: #fff;
+font-size: 14px;
+}
+
+
+.submit {
+cursor: pointer;
+width: 100%;
+padding: 14px;
+border: none;
+border-radius: 16px;
+background: linear-gradient(to right, #4a90e2, #6bb1ff);
+color: #fff;
+font-size: 16px;
+font-weight: 600;
+}
+
+.divider {
+display: flex;
+align-items: center;
+margin: 25px 0;
+}
+
+
+.divider::before,
+.divider::after {
+content: '';
+flex: 1;
+height: 1px;
+background: rgba(255,255,255,0.5);
+}
+
+
+.divider span {
+margin: 0 10px;
+font-size: 14px;
+}
+
+.social i {
+font-size: 32px;
+margin: 0 10px;
+cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 380px;
+    }
+
+    .cat-box img {
+        width: 190px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        max-width: 100%;
+        padding: 16px;
+    }
+
+    .logo img {
+        width: 45px;
+    }
+
+    .logo h1 {
+        font-size: 18px;
+    }
+
+    .cat-box img {
+        width: 160px;
+    }
+
+    .form h2 {
+        font-size: 18px;
+    }
+
+    .submit {
+        font-size: 15px;
+        padding: 13px;
+    }
+
+    .social i {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 360px) {
+    .cat-box img {
+        width: 140px;
+    }
+
+    .input-box {
+        padding: 12px;
+    }
+
+    .input-box input {
+        font-size: 13px;
+    }
+} */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Quicksand:wght@300..700&family=Rubik:wght@300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Rubik", sans-serif;
+}
+
+/* ================= BODY ================= */
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #5da9e9, #7bb7f0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    position: relative;   /* 🔑 untuk background cat */
+    overflow: hidden;
+}
+
+/* ================= CAT BACKGROUND ================= */
+
+.cat-box {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;           /* DI BELAKANG */
+    pointer-events: none;
+}
+
+.cat-box img {
+    width: 460px;
+    opacity: 0.85;
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    position: relative;
+    z-index: 5;           /* DI ATAS CAT */
+    padding: 20px;
+}
+
+/* ================= LOGO ================= */
+
+.logo img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+/* ================= FORM ================= */
+
+.form h2 {
+    text-align: left;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* INPUT */
+.input-box {
+    display: flex;
+    align-items: center;
+    background: rgba(255,255,255,0.35);
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 18px;
+}
+
+.input-box i {
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.input-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    color: #fff;
+    width: 100%;
+    font-size: 14px;
+}
+
+.toggle {
+    margin-left: auto;
+    cursor: pointer;
+}
+
+/* ================= FORGOT ================= */
+
+.forgot {
+    display: block;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #fff;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+/* ================= BUTTON ================= */
+
+ .sumbit {
+    text-decoration: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(to right, #4a90e2, #6bb1ff);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+/* HOVER SIMPLE */
+.sumbit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.submit:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ================= DIVIDER ================= */
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 25px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: rgba(255,255,255,0.5);
+}
+
+.divider span {
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+/* ================= SOCIAL ================= */
+
+.social i {
+    font-size: 32px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.social i:hover {
+    transform: scale(1.1);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 380px;
+    }
+
+    .cat-box img {
+        width: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        max-width: 100%;
+        padding: 16px;
+    }
+
+    .logo img {
+        width: 70px;
+    }
+
+    .form h2 {
+        font-size: 18px;
+    }
+
+    .submit {
+        font-size: 15px;
+        padding: 13px;
+    }
+
+    .social i {
+        font-size: 28px;
+    }
+
+    .cat-box img {
+        width: 300px;
+        opacity: 0.75;
+    }
+}
+
+@media (max-width: 360px) {
+    .cat-box img {
+        width: 140px;
+    }
+
+    .input-box {
+        padding: 12px;
+    }
+
+    .input-box input {
+        font-size: 13px;
+    }
+}

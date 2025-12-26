@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f9ff;
+}
+
+/* APP */
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 260px;
+    background: #0077b6;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.brand img {
+    width: 36px;
+}
+
+.user {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.user img {
+    width: 60px;
+    border-radius: 50%;
+}
+
+.menu a {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 8px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.menu a.active,
+.menu a:hover {
+    background: #8ecae6;
+}
+
+.help {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* OVERLAY */
+.overlay {
+    display: none;
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* TOPBAR */
+.topbar {
+    background: #0077b6;
+    color: #fff;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hamburger {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.shop {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.shop img {
+    width: 38px;
+    border-radius: 50%;
+}
+
+.top-icon i {
+    margin-left: 15px;
+    font-size: 18px;
+}
+
+/* CONTENT */
+.content {
+    padding: 25px;
+}
+
+/* TAB */
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tab {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 14px 14px 0 0;
+    background: #eaf4ff;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: #fff;
+    color: #0077b6;
+    font-weight: 600;
+}
+
+/* CLINIC CARD */
+.clinic-card {
+    background: #fff;
+    border-radius: 16px;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.clinic-card img {
+    width: 200px;
+    border-radius: 12px;
+}
+
+.map-btn {
+    margin-top: 10px;
+    background: #0077b6;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* TABLE */
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.add-btn {
+    background: #0077b6;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+}
+
+.table-box {
+    background: #fff;
+    border-radius: 16px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid #eaeaea;
+}
+
+th {
+    color: #0077b6;
+    text-align: left;
+}
+
+.price {
+    font-weight: bold;
+    color: #0077b6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+
+    .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        height: 100%;
+        transform: translateX(-100%);
+        transition: 0.3s;
+        z-index: 1001;
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+    .overlay.show {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.45);
+        z-index: 1000;
+    }
+}
+
+@media (min-width: 901px) {
+    .hamburger {
+        display: none;
+    }
+}
